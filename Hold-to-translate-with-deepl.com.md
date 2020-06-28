@@ -1,4 +1,4 @@
-## require 
+## Dependencies
 * `xsel`
 * `google-chrome`
 
