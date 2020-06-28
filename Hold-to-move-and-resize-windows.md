@@ -1,8 +1,8 @@
 Ref: https://help.ubuntu.com/stable/ubuntu-help/shell-windows-states.html.en
 
-## require
+## Dependencies
 
-* fusuma-plugin-sendkey
+* [fusuma-plugin-sendkey](https://github.com/iberianpig/fusuma-plugin-sendkey)
 
 
 ```
