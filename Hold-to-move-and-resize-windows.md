@@ -1,3 +1,6 @@
+* 4 fingers hold → Handle and move the active window
+* 4 fingers hold + Shift key → resize the active window
+
 Ref: https://help.ubuntu.com/stable/ubuntu-help/shell-windows-states.html.en
 
 ## Dependencies
